@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<script src="./script.js" type="module"></script>
+		<title>Document</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<main>
+			<section id="type-selection">
+				<h2>Selecciona la categoria que quieres jugar</h2>
+				<button
+					id="cat-1"
+					class="category-button"
+					data-name="antiguo y nuevo testamento"
+					data-source="testament"
+				>
+					1. Antiguo/nuevo testamento
+				</button>
+				<button
+					id="cat-2"
+					class="category-button"
+					data-name="Verdadero o Falso"
+					data-source="trueFalse"
+				>
+					2. Verdadero/Falso
+				</button>
+				<button
+					id="cat-3"
+					class="category-button"
+					data-name="varios temas"
+					data-source="multiple"
+				>
+					3. Opcion múltiple
+				</button>
+				<button
+					id="cat-4"
+					class="category-button"
+					data-name="enseñanza"
+					data-source="teach"
+				>
+					4. Hora de enseñar
+				</button>
+			</section>
+			<section id="questions" class="hide">
+				<h2>Pregunta sobre <span id="category-name"></span></h2>
+				<p id="question-text">...</p>
+				<section id="timer-section" class="hide">
+					<hr />
+					<h4>Tiempo restante</h4>
+					<h3><span id="time-left">30</span></h3>
+					<button id="activate-timer">Iniciar reloj</button>
+					<hr />
+				</section>
+				<button id="new-question">Nueva pregunta</button>
+				<button id="back-button">Volver a selección de categorias</button>
+			</section>
+		</main>
+	</body>
+</html>

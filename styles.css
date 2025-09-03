@@ -1,0 +1,114 @@
+.hide {
+	display: none !important;
+}
+
+html,
+body {
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+	padding: 20px;
+	border: none;
+	outline: none;
+	background-color: rgb(159, 181, 201);
+	width: 40%;
+	margin: 10px auto;
+	border-radius: 20px;
+}
+
+body {
+	background-color: blanchedalmond;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+	text-align: center;
+}
+
+#cat-1 {
+	background-color: rgb(103, 244, 244);
+}
+
+#cat-2 {
+	background-color: rgb(218, 244, 103);
+}
+
+#cat-3 {
+	background-color: rgb(252, 128, 79);
+}
+
+#cat-4 {
+	background-color: rgb(181, 149, 208);
+}
+
+#cat-1:hover {
+	background-color: rgb(70, 193, 193);
+}
+
+#cat-2:hover {
+	background-color: rgb(172, 194, 74);
+}
+
+#cat-3:hover {
+	background-color: rgb(205, 105, 65);
+}
+
+#cat-4:hover {
+	background-color: rgb(143, 109, 170);
+}
+
+#new-question {
+	background-color: greenyellow;
+}
+#new-question:hover {
+	background-color: rgb(130, 193, 36);
+}
+
+#back-button {
+	background-color: rgb(185, 55, 55);
+	color: white;
+}
+
+#back-button:hover {
+	background-color: rgb(141, 37, 37);
+}
+
+#timer-section {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	width: 100%;
+}
+
+#timer-section hr {
+	width: 100%;
+}
+
+#activate-timer {
+	background-color: rgb(57, 220, 57);
+}
+
+#activate-timer.running {
+	background-color: rgb(236, 14, 22);
+	color: white;
+}
+
+#type-selection {
+	display: flex;
+	flex-direction: column;
+}
+
+#questions {
+	display: flex;
+	flex-direction: column;
+}
+
+main {
+	max-width: 1000px;
+	padding: 50px;
+	margin: 0 auto;
+}
